@@ -1,0 +1,15 @@
+venv/
+*.pyc
+__pycache__/
+db.sqlite3
+.DS_Store
+*.log
+.system_generated/
+tasks/
+mcp/
+walkthrough.md
+task.md
+implementation_plan.md
+api_documentation.md
+*.mjs
+*.func/
